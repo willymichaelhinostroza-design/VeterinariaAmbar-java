@@ -1,0 +1,6 @@
+{
+  "name": "Desarrollo Web Integrado Java EE - UTP",
+  "description": "Sistema de gestión para Clínica Veterinaria Ambar con laboratorio interactivo de Java EE, Servlets, JDBC, JSP, JSTL, JSF (Managed Beans) y RESTful APIs (JAX-RS/JSON) según el sílabo UTP 100000ST21.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
